@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Steak, Potatoes & Broccoli</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html,body{width:100%;min-height:100%;background:#111;}
+body{font-family:'DM Sans',Arial,sans-serif;display:flex;justify-content:center;padding:20px 12px;}
+.card{background:#1a1a1a;border-radius:18px;overflow:hidden;width:100%;max-width:500px;box-shadow:0 20px 60px rgba(0,0,0,0.7);}
+.img-wrap{position:relative;width:100%;}
+.img-wrap img{width:100%;height:260px;object-fit:cover;display:block;}
+.badge{position:absolute;top:12px;left:12px;background:#e8500a;color:#fff;font-family:'Bebas Neue',Arial,sans-serif;font-size:12px;letter-spacing:2px;padding:4px 12px;border-radius:6px;}
+.body{padding:22px 22px 30px;}
+.title{font-family:'Bebas Neue',Arial,sans-serif;font-size:26px;color:#f0ede8;line-height:1.15;margin-bottom:12px;}
+.meta{font-size:13px;color:#888;margin-bottom:18px;}
+.meta strong{color:#ccc;}
+.meta span{margin-right:16px;}
+.macros{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:22px;}
+.macro{background:#242424;border:1px solid rgba(255,255,255,0.07);border-radius:10px;padding:11px 4px;text-align:center;}
+.macro-val{font-family:'Bebas Neue',Arial,sans-serif;font-size:21px;color:#e8500a;line-height:1;}
+.macro-lbl{font-size:10px;color:#777;letter-spacing:1px;text-transform:uppercase;margin-top:3px;}
+.divider{border:none;border-top:1px solid rgba(255,255,255,0.08);margin:0 0 20px;}
+.section-label{font-size:10px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:#e8500a;margin-bottom:12px;}
+table{width:100%;border-collapse:collapse;margin-bottom:24px;}
+td{font-size:14px;padding:11px 0;border-bottom:1px solid rgba(255,255,255,0.07);}
+tr:last-child td{border-bottom:none;}
+.ing-name{color:#d0ccc8;}
+.ing-amt{text-align:right;font-weight:600;color:#e8500a;white-space:nowrap;padding-left:12px;}
+.steps{}
+.step{display:flex;gap:12px;margin-bottom:12px;align-items:flex-start;}
+.step:last-child{margin-bottom:0;}
+.num{flex-shrink:0;width:26px;height:26px;background:#e8500a;border-radius:50%;color:#fff;font-family:'Bebas Neue',Arial,sans-serif;font-size:14px;text-align:center;line-height:26px;}
+.step-text{font-size:14px;color:#b8b4b0;line-height:1.65;padding-top:3px;}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="img-wrap">
+    <img src="https://images.unsplash.com/photo-1600891964092-4316c288032e?w=800&q=80" alt="Steak with potatoes and broccoli"/>
+    <div class="badge">HIGH PROTEIN</div>
+  </div>
+  <div class="body">
+    <h1 class="title">Pan-Seared Steak, Crispy Potatoes &amp; Garlic Broccoli</h1>
+    <p class="meta">
+      <span>&#128336; <strong>35 min</strong></span>
+      <span>&#127869; Serves <strong>1</strong></span>
+    </p>
+    <div class="macros">
+      <div class="macro"><div class="macro-val">620</div><div class="macro-lbl">kcal</div></div>
+      <div class="macro"><div class="macro-val">55g</div><div class="macro-lbl">protein</div></div>
+      <div class="macro"><div class="macro-val">22g</div><div class="macro-lbl">fat</div></div>
+      <div class="macro"><div class="macro-val">42g</div><div class="macro-lbl">carbs</div></div>
+    </div>
+    <hr class="divider"/>
+    <p class="section-label">Ingredients</p>
+    <table>
+      <tr><td class="ing-name">Sirloin or Ribeye Steak</td><td class="ing-amt">200g</td></tr>
+      <tr><td class="ing-name">Baby Potatoes</td><td class="ing-amt">200g</td></tr>
+      <tr><td class="ing-name">Broccoli Florets</td><td class="ing-amt">150g</td></tr>
+      <tr><td class="ing-name">Olive Oil</td><td class="ing-amt">1 tbsp</td></tr>
+      <tr><td class="ing-name">Garlic Cloves</td><td class="ing-amt">2 cloves</td></tr>
+      <tr><td class="ing-name">Butter</td><td class="ing-amt">1 tsp</td></tr>
+      <tr><td class="ing-name">Salt &amp; Black Pepper</td><td class="ing-amt">to taste</td></tr>
+      <tr><td class="ing-name">Fresh Rosemary <span style="color:#555">(optional)</span></td><td class="ing-amt">1 sprig</td></tr>
+      <tr><td class="ing-name">Chilli Flakes <span style="color:#555">(optional)</span></td><td class="ing-amt">pinch</td></tr>
+    </table>
+    <hr class="divider"/>
+    <p class="section-label">Method</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><div class="step-text">Halve the baby potatoes and boil in salted water for 15 minutes until fork-tender. Drain and set aside.</div></div>
+      <div class="step"><div class="num">2</div><div class="step-text">Pat the steak dry with kitchen paper. Season generously with salt and black pepper on both sides. Rest at room temperature for 10 minutes.</div></div>
+      <div class="step"><div class="num">3</div><div class="step-text">Heat a cast iron pan over high heat until smoking. Add olive oil then sear the steak 2&ndash;3 minutes each side for medium-rare. Add butter and rosemary in the last minute and baste continuously.</div></div>
+      <div class="step"><div class="num">4</div><div class="step-text">Remove the steak and rest on a board for 5 minutes &mdash; this keeps it juicy. <strong style="color:#f0ede8;">Do not skip this step.</strong></div></div>
+      <div class="step"><div class="num">5</div><div class="step-text">In the same pan add potatoes cut-side down. Fry 4&ndash;5 minutes over medium-high heat until golden and crispy. Season with salt.</div></div>
+      <div class="step"><div class="num">6</div><div class="step-text">Steam broccoli 3&ndash;4 minutes until bright green and just tender. Toss with crushed garlic, a drizzle of olive oil, and chilli flakes if using.</div></div>
+      <div class="step"><div class="num">7</div><div class="step-text">Slice steak against the grain. Plate everything up and serve immediately.</div></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
